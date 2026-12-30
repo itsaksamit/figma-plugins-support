@@ -1,0 +1,54 @@
+name: Report an issue
+description: Describe a problem you encountered in a plugin.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Use made-up data. Leave out private links, files, real translations, credentials and personal details. Check screenshots before uploading.
+  - type: dropdown
+    id: plugin
+    attributes:
+      label: Plugin
+      options:
+        - Localization Hub
+        - Lister
+        - Instance Relay — Copy & Swap
+        - Page Commander
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      description: Include the version if you know it.
+      placeholder: "1.0.0"
+  - type: input
+    id: environment
+    attributes:
+      label: Where did this happen?
+      description: Include your operating system and whether you used Figma Desktop or a browser.
+      placeholder: Figma Desktop on macOS
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Start with a blank file and use a small example that is safe to share.
+      placeholder: |
+        1. Open the plugin in a new file.
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the error message if you can remove any private details.
+    validations:
+      required: true

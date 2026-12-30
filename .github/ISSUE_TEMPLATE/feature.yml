@@ -1,0 +1,38 @@
+name: Suggest a feature
+description: Tell us what you want to do and how the plugin could help.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This suggestion will be public.** Use made-up examples. Leave out private links, files, real translations, credentials and personal details. Check screenshots before uploading.
+  - type: dropdown
+    id: plugin
+    attributes:
+      label: Plugin
+      options:
+        - Localization Hub
+        - Lister
+        - Instance Relay — Copy & Swap
+        - Page Commander
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: Describe your workflow and where you get stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: How could the plugin help?
+      description: Describe what you would like to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you handle this today?
+      description: Share a workaround if you have one.
